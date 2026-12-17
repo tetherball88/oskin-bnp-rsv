@@ -1,0 +1,7 @@
+{
+  "blacklistedSkinsShowInMenu": false,
+  "disableSkinDistribution": "all",
+  "excludedNpcsGetSkins": false,
+  "ownTexturesGetSkins": false,
+  "playerFollowsRules": false
+}
